@@ -1,0 +1,81 @@
+section {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 10px;
+    height: 100vh;
+    grid-auto-rows: 1fr;
+}
+section div {
+    background-color: #FFD600;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.s1  { 
+    grid-column: span 1;  
+}
+.s2  { 
+    grid-column: span 11;  
+}
+.s3  { 
+    grid-column: span 2;  
+}
+.s4  {
+    grid-column: span 10;  
+}
+.s5  { 
+    grid-column: span 3;  
+}
+.s6  { 
+    grid-column: span 9;  
+}
+.s7  { 
+    grid-column: span 4;  
+}
+.s8  { 
+    grid-column: span 8;  
+}
+.s9  { 
+    grid-column: span 5;  
+}
+.s10 { 
+    grid-column: span 7; 
+}
+.s11 { 
+    grid-column: span 6; 
+}
+.s12  { 
+    grid-column: span 6;  
+}
+.s13  { 
+    grid-column: span 7;  
+}
+.s14  {
+    grid-column: span 5;  
+}
+.s15  { 
+    grid-column: span 8;  
+}
+.s16  { 
+    grid-column: span 4;  
+}
+.s17  { 
+    grid-column: span 9;  
+}
+.s18  { 
+    grid-column: span 3;  
+}
+.s19  { 
+    grid-column: span 10;  
+}
+.s20 { 
+    grid-column: span 2; 
+}
+.s21 { 
+    grid-column: span 11; 
+}
+.s22{
+    grid-column: span 1;
+}
