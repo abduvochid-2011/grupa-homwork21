@@ -1,0 +1,40 @@
+section {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 10px;
+    height: 100vh;
+}
+section div {
+    background-color: #FFD600;
+    color: white;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 5px;
+}
+.div1 {
+    grid-column: span 12;
+    grid-row: span 12;
+}
+.div2 {
+    grid-column: span 6;
+    grid-row: span 6;
+}
+.div3 {
+    grid-column: span 4;
+    grid-row: span 4;
+}
+.div4 {
+    grid-column: span 3;
+    grid-row: span 3;
+}
+.div5 {
+    grid-column: span 2;
+    grid-row: span 3;
+}
+.div6 {
+    grid-column: span 1;
+    grid-row: span 1;
+}
