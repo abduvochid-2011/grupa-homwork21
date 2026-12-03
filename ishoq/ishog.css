@@ -1,0 +1,515 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eee;
+    padding: 20px;
+}
+
+h2 {
+    margin: 30px 0 8px;
+}
+
+.box {
+    display: grid;
+    gap: 8px;
+    padding: 8px;
+    height: 500px;
+    max-width: 1500px;
+    background-color: #fff;
+}
+
+.box div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+
+.p2 {
+    background-color: #444;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.p2 .salom1 {
+    background-color: #f44336;
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+.p2 .salom2 {
+    background-color: #fff;
+    grid-column: 1;
+    grid-row: 3;
+}
+
+.p2 .salom3 {
+    background-color: #29c4d1;
+    grid-column: 2 / 4;
+    grid-row: 1;
+}
+
+.p2 .salom4 {
+    background-color: #d4b26a;
+    grid-column: 4 / 6;
+    grid-row: 1;
+}
+
+.p2 .salom5 {
+    background-color: #d4b26a;
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.p2 .salom6 {
+    background-color: #fff;
+    grid-column: 3 / 5;
+    grid-row: 2;
+}
+
+.p2 .salom7 {
+    background-color: #f44336;
+    grid-column: 5;
+    grid-row: 2 / 4;
+}
+
+.p2 .salom8 {
+    background-color: #f44336;
+    grid-column: 2 / 4;
+    grid-row: 3;
+}
+
+.p2 .salom9 {
+    background-color: #29c4d1;
+    grid-column: 4;
+    grid-row: 3;
+}
+
+.p3 {
+    height: 500px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+}
+
+.p3 div {
+    border-radius: 6px;
+}
+
+.p3 .salom1 {
+    background-color: #f0508a;
+    grid-column: 1 / 4;
+}
+
+.p3 .salom2 {
+    background-color: #f2486a;
+}
+
+.p3 .salom3 {
+    background-color: #fdd57e;
+    grid-row: 2 / 4;
+}
+
+.p3 .salom4 {
+    background-color: #f2486a;
+}
+
+.p3 .salom5 {
+    background-color: #c8607c;
+    grid-row: 3 / 5;
+}
+
+.p3 .salom6 {
+    background-color: #8cc4d1;
+}
+
+.p3 .salom7 {
+    background-color: #ff7a3d;
+    grid-column: 2 / 4;
+}
+
+.p3 .salom8 {
+    padding: 30px;
+    background-color: #4b46a3;
+    grid-column: 1 / 3;
+}
+
+.p3 .salom9 {
+    background-color: #fdd57e;
+}
+
+
+.p4 {
+    background-color: #eaffea;
+    height: 560px;
+    grid-template-columns: 1fr 3fr 3fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+}
+
+.p4 div {
+    background-color: #39ff33;
+    border: 1px solid #333;
+}
+
+.p4 .salom1 {
+    grid-column: 1 / 4;
+}
+
+.p4 .salom2 {
+    grid-row: 2 / 4;
+}
+
+.p4 .salom3 {
+    grid-column: 2 / 4;
+}
+
+.p4 .salom6 {
+    grid-column: 1 / 4;
+}
+
+.p5 {
+    height: 530px;
+    background-color: #fff;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 4px;
+}
+
+.p5 div {
+    background-color: gold;
+    color: #fff;
+}
+
+.p5 .salom1 {
+    grid-column: span 12;
+}
+
+.p5 .salom2,
+.p5 .salom3 {
+    grid-column: span 6;
+}
+
+.p5 .salom4,
+.p5 .salom5,
+.p5 .salom6 {
+    grid-column: span 4;
+}
+
+.p5 .salom7,
+.p5 .salom8,
+.p5 .salom9,
+.p5 .salom10 {
+    grid-column: span 3;
+}
+
+.p5 .salom11 {
+    grid-column: span 2;
+}
+
+.p5 .salom12 {
+    grid-column: span 2;
+}
+
+.p5 .salom13 {
+    grid-column: span 2;
+}
+
+.p5 .salom14 {
+    grid-column: span 2;
+}
+
+.p5 .salom15 {
+    grid-column: span 2;
+}
+
+.p5 .salom16 {
+    grid-column: span 2;
+}
+
+
+.p7 {
+    height: 560px;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(11, 1fr);
+    gap: 4px;
+
+}
+
+.p7 div {
+    background-color: gold;
+    color: #fff;
+    font-size: 10px;
+}
+
+.p7 .salom1 {
+    grid-column: span 1;
+}
+
+.p7 .salom2 {
+    grid-column: span 11;
+}
+
+.p7 .salom3 {
+    grid-column: span 2;
+}
+
+.p7 .salom4 {
+    grid-column: span 10;
+}
+
+.p7 .salom5 {
+    grid-column: span 3;
+}
+
+.p7 .salom6 {
+    grid-column: span 9;
+}
+
+.p7 .salom7 {
+    grid-column: span 4;
+}
+
+.p7 .salom8 {
+    grid-column: span 8;
+}
+
+.p7 .salom9 {
+    grid-column: span 5;
+}
+
+.p7 .salom10 {
+    grid-column: span 7;
+}
+
+.p7 .salom11 {
+    grid-column: span 6;
+}
+
+.p7 .salom12 {
+    grid-column: span 6;
+}
+
+.p7 .salom13 {
+    grid-column: span 7;
+}
+
+.p7 .salom14 {
+    grid-column: span 5;
+}
+
+.p7 .salom15 {
+    grid-column: span 8;
+}
+
+.p7 .salom16 {
+    grid-column: span 4;
+}
+
+.p7 .salom17 {
+    grid-column: span 9;
+}
+
+.p7 .salom18 {
+    grid-column: span 3;
+}
+
+.p7 .salom19 {
+    grid-column: span 10;
+}
+
+.p7 .salom20 {
+    grid-column: span 2;
+}
+
+.p7 .salom21 {
+    grid-column: span 11;
+}
+
+.p7 .salom22 {
+    grid-column: span 1;
+}
+
+.p8 {
+    height: 570px;
+    max-width: 1500px;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+}
+
+.p8 div {
+    background-color: #663399;
+    border-radius: 4px;
+}
+
+.p8 .salom1 {
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+.p8 .salom2 {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.p8 .salom3 {
+    grid-column: 3 / 5;
+    grid-row: 1;
+}
+
+.p8 .salom4 {
+    grid-column: 5;
+    grid-row: 1;
+}
+
+.p8 .salom5 {
+    grid-column: 6;
+    grid-row: 1 / 3;
+}
+
+.p8 .salom6 {
+    grid-column: 2 / 4;
+    grid-row: 2;
+}
+
+.p8 .salom7 {
+    grid-column: 4;
+    grid-row: 2 / 4;
+}
+
+.p8 .salom8 {
+    grid-column: 5;
+    grid-row: 2;
+}
+
+.p8 .salom9 {
+    grid-column: 1 / 3;
+    grid-row: 3;
+}
+
+.p8 .salom10 {
+    grid-column: 3;
+    grid-row: 3 / 5;
+}
+
+.p8 .salom11 {
+    grid-column: 5 / 7;
+    grid-row: 3;
+}
+
+.p8 .salom12 {
+    grid-column: 1;
+    grid-row: 4;
+}
+
+.p8 .salom13 {
+    grid-column: 2;
+    grid-row: 4;
+}
+
+.p8 .salom14 {
+    grid-column: 4 / 6;
+    grid-row: 4;
+}
+
+.p8 .salom15 {
+    grid-column: 6;
+    grid-row: 4;
+}
+
+.skills-title {
+    text-align: center;
+    font-family: Poppins, Arial, sans-serif;
+    font-size: 36px;
+    margin: 60px 0 40px;
+    
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    max-width: 850px;
+    margin: 0 auto 60px;
+    font-family: Poppins, Arial, sans-serif;
+    margin-left: 100px;
+}
+
+.skills .card {
+    background: #e8e8e8;
+    border-radius: 6px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.skills h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #263238;
+}
+
+.skills p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #8a8a99;
+}
+
+.skills .rasm {
+    background: #d0d0d0;
+    border-radius: 6px;
+    min-height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    flex: 1;
+}
+
+.skills .btn {
+    background: #263238;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 0;
+    width: 100px;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.skills .salom1 {
+    grid-row: 1 /4;
+}
+
+ 
+.skills .salom2 {
+     grid-row: 1 / 3;
+}
+ 
+.skills .salom3 {
+     grid-row: 1 / 3;
+}
+
+.skills .salom4 {
+    grid-column: 2 / 4;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+ .skills .salom4 .matn {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.skills .salom4 .rasm {
+    flex: 1;
+}
